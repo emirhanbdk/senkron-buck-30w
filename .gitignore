@@ -1,0 +1,21 @@
+# KiCad
+*-backups/
+fp-info-cache
+*.kicad_prl
+*-bak
+*.bak
+_autosave-*
+*.lck
+
+# Ders raporlari ve ucuncu taraf belgeler
+*.docx
+*datasheet*.pdf
+
+# Arsivler
+*.zip
+*.rar
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
