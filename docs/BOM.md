@@ -1,6 +1,6 @@
 # Parça listesi
 
-Kart üzerinde kullanılan parçalar. Tedarik sürecinde değişen kalemler nihai hâlleriyle listelenmiştir.
+Kartta kullandığım parçalar. Tedarikte değişen parçaları son hâlleriyle yazdım.
 
 | Ref | Parça | Not |
 | :--- | :--- | :--- |
